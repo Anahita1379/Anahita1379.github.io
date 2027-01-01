@@ -1,7 +1,7 @@
 # Social links shown on the About page, in this order.
 # For more options see https://github.com/george-gca/jekyll-socials
-# email: you@example.com # TODO — add only if you want your email public
-github_username: Anahita1379
+email: aeshghet@caltech.edu # shown as an email icon on the home page (owner asked, 2026-12-31)
+# github_username: Anahita1379 # hidden on the site; remove the leading "# " to show the GitHub icon again
 # linkedin_username: # TODO
 # scholar_userid: # TODO — the id in your Google Scholar profile URL
 # orcid_id: # TODO

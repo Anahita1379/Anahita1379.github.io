@@ -3,7 +3,8 @@ layout: page
 permalink: /publications/
 title: publications
 description: Publications in reverse chronological order.
-nav: true
+nav: false # hidden for now; set to true (and remove "published: false") to bring the page back
+published: false
 nav_order: 2
 ---
 
